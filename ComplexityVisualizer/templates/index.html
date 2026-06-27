@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithm Complexity Visualizer</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        🚀 Algorithm Visualizer
+    </div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/algorithms">Algorithms</a></li>
+        <li><a href="/about">About</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+
+    <h1>Time Complexity Visualizer</h1>
+
+    <p>
+        Compare the growth of different time complexities by changing
+        the input size (n).
+    </p>
+
+</section>
+
+<!-- Slider -->
+
+<section class="slider-box">
+
+    <h2>Choose Input Size (n)</h2>
+
+    <input
+        type="range"
+        min="1"
+        max="100"
+        value="10"
+        id="slider"
+    >
+
+    <h3 id="nValue">n = 10</h3>
+
+</section>
+
+<!-- Table -->
+
+<section class="table-section">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Complexity</th>
+<th>Value</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>O(1)</td>
+<td id="o1"></td>
+</tr>
+
+<tr>
+<td>O(log n)</td>
+<td id="olog"></td>
+</tr>
+
+<tr>
+<td>O(n)</td>
+<td id="on"></td>
+</tr>
+
+<tr>
+<td>O(n log n)</td>
+<td id="onlog"></td>
+</tr>
+
+<tr>
+<td>O(n²)</td>
+<td id="on2"></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- Chart -->
+
+<section class="chart-container">
+
+<h2>Growth Comparison</h2>
+
+<canvas id="complexityChart"></canvas>
+
+</section>
+
+<!-- Cards -->
+
+<section class="cards">
+
+<div class="card">
+<h2>O(1)</h2>
+<p>Constant Time</p>
+<p>Example: Array Access</p>
+</div>
+
+<div class="card">
+<h2>O(log n)</h2>
+<p>Binary Search</p>
+<p>Very Fast</p>
+</div>
+
+<div class="card">
+<h2>O(n)</h2>
+<p>Linear Search</p>
+<p>Scans every element</p>
+</div>
+
+<div class="card">
+<h2>O(n log n)</h2>
+<p>Merge Sort</p>
+<p>Efficient Sorting</p>
+</div>
+
+<div class="card">
+<h2>O(n²)</h2>
+<p>Bubble Sort</p>
+<p>Nested Loops</p>
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+Designed using Flask • HTML • CSS • JavaScript • Chart.js
+
+</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

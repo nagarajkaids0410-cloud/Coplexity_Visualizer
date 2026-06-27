@@ -1,0 +1,217 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#121212,#1c1c1c,#2d2d2d);
+    min-height:100vh;
+    color:#ffffff;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#ffb703;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ffffff;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffb703;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#ffb703;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    color:#dddddd;
+}
+
+/* ================= SLIDER ================= */
+
+.slider-box{
+    width:85%;
+    margin:30px auto;
+    padding:30px;
+    border-radius:18px;
+    background:#202020;
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+    text-align:center;
+}
+
+.slider-box input{
+    width:80%;
+    accent-color:#ffb703;
+}
+
+#nValue{
+    margin-top:15px;
+    font-size:26px;
+    color:#ffb703;
+}
+
+/* ================= TABLE ================= */
+
+.table-section{
+    width:85%;
+    margin:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#202020;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+th{
+    background:#ffb703;
+    color:#000;
+    padding:15px;
+}
+
+td{
+    text-align:center;
+    padding:15px;
+    border-bottom:1px solid #444;
+}
+
+tr:hover{
+    background:#2b2b2b;
+}
+
+/* ================= CHART ================= */
+
+.chart-container{
+    width:85%;
+    margin:40px auto;
+    background:#202020;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+
+.chart-container h2{
+    text-align:center;
+    color:#ffb703;
+    margin-bottom:20px;
+}
+
+canvas{
+    background:#ffffff;
+    border-radius:10px;
+    padding:10px;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#202020;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(255,183,3,.3);
+}
+
+.card h2{
+    color:#ffb703;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#dddddd;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    padding:20px;
+    background:#1a1a1a;
+    color:#cccccc;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.slider-box input{
+    width:100%;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+table{
+    font-size:14px;
+}
+
+}
